@@ -2,6 +2,6 @@ Welcome to the EPL-datanalytics wiki!
 
 This project is Data Analytics engine for EPL player, team and league.
 
-[http://www.premierleague.com/content/dam/premierleague/site-content/about/about-premier-league.png]
+http://www.premierleague.com/content/dam/premierleague/site-content/about/about-premier-league.png
 
 
